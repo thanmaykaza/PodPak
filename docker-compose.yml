@@ -1,0 +1,14 @@
+services:
+  rag:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - ./data:/app/data:ro       # your documents
+      - rag-index:/app/index      # persisted index survives restarts
+    restart: unless-stopped
+volumes:
+  rag-index:
