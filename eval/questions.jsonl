@@ -1,0 +1,55 @@
+{"q": "How long does a response with max-age=3600 stay fresh?", "source": "http-caching.md", "keywords": ["one hour"]}
+{"q": "Which Cache-Control directive forbids caches from storing a response at all?", "source": "http-caching.md", "keywords": ["no-store"]}
+{"q": "What does the server send back when a resource has not changed since the client's ETag?", "source": "http-caching.md", "keywords": ["304"]}
+{"q": "How can static files be given long cache lifetimes but still update immediately when they change?", "source": "http-caching.md", "keywords": ["hash"]}
+{"q": "Which file do modern Python projects use to declare metadata and the build backend?", "source": "python-packaging.md", "keywords": ["pyproject.toml"]}
+{"q": "Why is installing a wheel faster than installing a source distribution?", "source": "python-packaging.md", "keywords": ["compiler"]}
+{"q": "What does the py3-none-any tag mean on a wheel?", "source": "python-packaging.md", "keywords": ["pure python"]}
+{"q": "Which command prints the exact versions of installed Python packages?", "source": "python-packaging.md", "keywords": ["pip freeze"]}
+{"q": "Can a multicolumn B-tree index on (a, b) be used when filtering only on b?", "source": "postgres-indexes.md", "keywords": ["leading column"]}
+{"q": "Which PostgreSQL index type suits full-text search on tsvector columns?", "source": "postgres-indexes.md", "keywords": ["gin"]}
+{"q": "How do I build a PostgreSQL index without blocking writes?", "source": "postgres-indexes.md", "keywords": ["concurrently"]}
+{"q": "What does a partial index contain?", "source": "postgres-indexes.md", "keywords": ["where"]}
+{"q": "What does a Git blob store?", "source": "git-internals.md", "keywords": ["contents of a file"]}
+{"q": "Why is creating a Git branch cheap?", "source": "git-internals.md", "keywords": ["one small file"]}
+{"q": "Why shouldn't you rebase a branch other people have already pulled?", "source": "git-internals.md", "keywords": ["rewrites"]}
+{"q": "How can I recover commits I thought were lost in Git?", "source": "git-internals.md", "keywords": ["reflog"]}
+{"q": "What are the three steps of the TCP handshake?", "source": "tcp-basics.txt", "keywords": ["syn", "ack"]}
+{"q": "What triggers TCP fast retransmit?", "source": "tcp-basics.txt", "keywords": ["three duplicate acknowledgments"]}
+{"q": "Which mechanism stops a fast sender from overwhelming a slow receiver in TCP?", "source": "tcp-basics.txt", "keywords": ["receive window"]}
+{"q": "Which transport protocol does HTTP/3's QUIC run on?", "source": "tcp-basics.txt", "keywords": ["udp"]}
+{"q": "What problem does PKCE solve in the authorization code flow?", "source": "oauth2.md", "keywords": ["intercepts the authorization code"]}
+{"q": "What are refresh tokens used for?", "source": "oauth2.md", "keywords": ["new access tokens"]}
+{"q": "Which parameter protects OAuth redirects against CSRF?", "source": "oauth2.md", "keywords": ["state"]}
+{"q": "What does OpenID Connect add on top of OAuth 2.0?", "source": "oauth2.md", "keywords": ["authentication"]}
+{"q": "Why should a Dockerfile install dependencies before copying the application source?", "source": "docker-images.md", "keywords": ["reinstall"]}
+{"q": "What is the benefit of a multi-stage Docker build?", "source": "docker-images.md", "keywords": ["smaller"]}
+{"q": "Why use the exec form for CMD in a Dockerfile?", "source": "docker-images.md", "keywords": ["pid 1"]}
+{"q": "Where should a containerized database keep its data?", "source": "docker-images.md", "keywords": ["volumes"]}
+{"q": "How many bytes does UTF-8 use for ASCII characters?", "source": "unicode-utf8.md", "keywords": ["single byte"]}
+{"q": "Why can an emoji have length 2 in JavaScript?", "source": "unicode-utf8.md", "keywords": ["utf-16"]}
+{"q": "What is mojibake?", "source": "unicode-utf8.md", "keywords": ["wrong encoding"]}
+{"q": "Why is Unicode normalization needed?", "source": "unicode-utf8.md", "keywords": ["more than one way"]}
+{"q": "Why can't a CNAME be used at the zone apex?", "source": "dns.md", "keywords": ["cannot coexist"]}
+{"q": "In an MX record, which priority value is preferred?", "source": "dns.md", "keywords": ["lower"]}
+{"q": "Which port and protocol do DNS queries normally use?", "source": "dns.md", "keywords": ["udp", "53"]}
+{"q": "Why lower a record's TTL before changing it?", "source": "dns.md", "keywords": ["old value"]}
+{"q": "What is the difference between Flexbox and Grid?", "source": "css-layout.md", "keywords": ["one-dimensional"]}
+{"q": "How do you make a responsive grid without media queries?", "source": "css-layout.md", "keywords": ["auto-fill"]}
+{"q": "Which HTTP methods are idempotent?", "source": "rest-api-design.md", "keywords": ["get", "put", "delete"]}
+{"q": "When should an API return 403 instead of 401?", "source": "rest-api-design.md", "keywords": ["not allowed"]}
+{"q": "Why is cursor pagination better than offset pagination for large tables?", "source": "rest-api-design.md", "keywords": ["stable"]}
+{"q": "What octal permission mode is required for private SSH keys?", "source": "linux-permissions.pdf", "keywords": ["600"]}
+{"q": "With a umask of 022, what mode do new files get?", "source": "linux-permissions.pdf", "keywords": ["644"]}
+{"q": "Why does the passwd command use the setuid bit?", "source": "linux-permissions.pdf", "keywords": ["password file"]}
+{"q": "What does the execute permission mean on a directory?", "source": "linux-permissions.pdf", "keywords": ["enter the directory"]}
+{"q": "Who won the 2018 FIFA World Cup?", "source": null, "keywords": []}
+{"q": "What is the boiling point of water at sea level in Fahrenheit?", "source": null, "keywords": []}
+{"q": "How do I configure a Kubernetes horizontal pod autoscaler?", "source": null, "keywords": []}
+{"q": "What is the time complexity of quicksort in the worst case?", "source": null, "keywords": []}
+{"q": "Which year did the French Revolution begin?", "source": null, "keywords": []}
+{"q": "How does React's useEffect cleanup function work?", "source": null, "keywords": []}
+{"q": "What is the recommended daily intake of vitamin C?", "source": null, "keywords": []}
+{"q": "How do I train a neural network with PyTorch?", "source": null, "keywords": []}
+{"q": "What is the price of a Tesla Model 3?", "source": null, "keywords": []}
+{"q": "How does a GraphQL resolver batch requests with DataLoader?", "source": null, "keywords": []}

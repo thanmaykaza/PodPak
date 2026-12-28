@@ -1,0 +1,94 @@
+{
+  "corpus": {
+    "documents": 12,
+    "chunks": 59
+  },
+  "questions": {
+    "answerable": 45,
+    "unanswerable": 10
+  },
+  "retrieval": {
+    "bm25": {
+      "recall@1": 0.9777777777777777,
+      "recall@3": 0.9777777777777777,
+      "recall@5": 1.0,
+      "mrr@5": 0.9833333333333333
+    },
+    "vector": {
+      "recall@1": 0.9777777777777777,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 0.985185185185185
+    },
+    "hybrid": {
+      "recall@1": 0.9777777777777777,
+      "recall@3": 0.9777777777777777,
+      "recall@5": 1.0,
+      "mrr@5": 0.9833333333333333
+    },
+    "hybrid_rerank": {
+      "recall@1": 0.9777777777777777,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 0.985185185185185
+    }
+  },
+  "answers": {
+    "accuracy": 0.8444444444444444,
+    "correct": 38,
+    "cited_expected_source": 0.9555555555555556,
+    "false_refusal_rate": 0.044444444444444446,
+    "abstention_accuracy_unanswerable": 1.0,
+    "abstained_correctly": 10
+  },
+  "latency_ms": {
+    "queries_timed": 275,
+    "p50": 1.32,
+    "p95": 1.55,
+    "note": "end-to-end query() in-process, cache disabled, single thread"
+  },
+  "failures": [
+    {
+      "q": "How can static files be given long cache lifetimes but still update immediately when they change?",
+      "expected": "http-caching.md",
+      "abstained": true,
+      "answer": "I don't know based on the provided documents."
+    },
+    {
+      "q": "Which PostgreSQL index type suits full-text search on tsvector columns?",
+      "expected": "postgres-indexes.md",
+      "abstained": false,
+      "answer": "They are the usual choice for full-text search on tsvector columns, for JSONB containment queries with the @> operator, and for array membership. [1]"
+    },
+    {
+      "q": "What are the three steps of the TCP handshake?",
+      "expected": "tcp-basics.txt",
+      "abstained": false,
+      "answer": "A TCP connection begins with a three-way handshake. [1]"
+    },
+    {
+      "q": "Why should a Dockerfile install dependencies before copying the application source?",
+      "expected": "docker-images.md",
+      "abstained": false,
+      "answer": "Because a change invalidates the cache for that layer and every layer after it, Dockerfiles should copy dependency manifests and install dependencies before copying the application source code. [1]"
+    },
+    {
+      "q": "What is the benefit of a multi-stage Docker build?",
+      "expected": "docker-images.md",
+      "abstained": false,
+      "answer": "A multi-stage build uses several FROM instructions in one Dockerfile. [1]"
+    },
+    {
+      "q": "Where should a containerized database keep its data?",
+      "expected": "docker-images.md",
+      "abstained": true,
+      "answer": "I don't know based on the provided documents."
+    },
+    {
+      "q": "Why is Unicode normalization needed?",
+      "expected": "unicode-utf8.md",
+      "abstained": false,
+      "answer": "Unicode normalization forms such as NFC and NFD convert text to a consistent representation so that string comparison and searching behave correctly. [1]"
+    }
+  ]
+}
