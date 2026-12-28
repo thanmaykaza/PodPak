@@ -1,0 +1,15 @@
+TCP Basics
+
+TCP (Transmission Control Protocol) provides a reliable, ordered byte stream between two hosts on top of IP, which itself only delivers individual packets on a best-effort basis.
+
+Connection setup. A TCP connection begins with a three-way handshake. The client sends a SYN segment with an initial sequence number, the server replies with SYN-ACK acknowledging it and choosing its own sequence number, and the client completes the handshake with an ACK. Only then can data flow in both directions.
+
+Reliability. Every byte has a sequence number. The receiver sends acknowledgments for the data it has received, and the sender retransmits segments that are not acknowledged before a retransmission timeout. Receiving three duplicate acknowledgments triggers fast retransmit without waiting for the timeout.
+
+Flow control. The receiver advertises a receive window telling the sender how many more bytes it can buffer, which prevents a fast sender from overwhelming a slow receiver.
+
+Congestion control. Separately, the sender keeps a congestion window that limits how much unacknowledged data may be in flight to avoid overloading the network. Slow start grows the congestion window exponentially until loss is detected or a threshold is reached, after which congestion avoidance grows it linearly. Many systems now use the CUBIC or BBR algorithms.
+
+Closing. A connection is closed with FIN segments from each side. The side that closes first enters the TIME_WAIT state for twice the maximum segment lifetime so that delayed packets from the old connection are not mistaken for a new one.
+
+TCP versus UDP. UDP sends independent datagrams with no handshake, ordering or retransmission. It has lower overhead and is used for DNS queries, video calls and games, where late data is useless anyway. QUIC, the transport under HTTP/3, builds reliability on top of UDP.
